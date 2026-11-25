@@ -1,0 +1,10 @@
+# CoreClean figure style.
+# plotstyle.use() applies this on top of matplotlib's defaults, so only list what differs.
+# Any rcParam works here: https://matplotlib.org/stable/users/explain/customizing.html
+
+font.family: Source Sans 3
+font.weight: normal
+font.size:   8
+
+# plt.cm.Purples(np.linspace(0.9, 0.1, 6)): dark to light
+axes.prop_cycle: cycler('color', ['4f1f8b', '6c54a5', '8b87bf', 'b1b1d5', 'd8d8ea', 'f2f0f7'])
